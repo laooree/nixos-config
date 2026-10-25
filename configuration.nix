@@ -155,6 +155,7 @@
         pkgs.pokemmo-installer
         pkgs.qbittorrent
         pkgs.qucs-s
+        pkgs.rlwrap
         pkgs.sl
         pkgs.spotify
         pkgs.telegram-desktop
