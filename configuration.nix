@@ -147,6 +147,7 @@
         pkgs-unstable.neovim
         pkgs.ngspice
         pkgs.obs-studio
+        pkgs.octaveFull
         pkgs.onlyoffice-desktopeditors
         pkgs.p7zip
         pkgs-unstable.pcloud

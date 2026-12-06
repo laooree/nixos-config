@@ -12,16 +12,16 @@
     environment.systemPackages = [
 
         (pkgs-unstable.vivaldi.overrideAttrs (oldAttrs: rec {
-            version = "8.3.4191.44";
+            version = "8.3.4191.52";
             src = pkgs.fetchurl {
                 url = "https://downloads.vivaldi.com/stable/vivaldi-stable_${version}-1_amd64.deb";
-                hash = "sha256-Z+3S0Udjl+xTfPjyv81IK7pH5i60ONd+twT5MUrc0ss=";
+                hash = "sha256-oMbnwboNxG2mNGGxhusIx6x02r5HX+fIsOa7rZ+Hiuk=";
             };
         }))
         pkgs-unstable.vivaldi-ffmpeg-codecs
 
         pkgs-unstable.tor-browser
-
+        pkgs-unstable.chromium
     ];
 
 }
