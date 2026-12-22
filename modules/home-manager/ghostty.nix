@@ -9,7 +9,7 @@
   programs.ghostty = {
     enable = true;
     settings = {
-      font-size = 16;
+      font-size = 15;
       font-family = "AdwaitaMono Nerd Font";
       font-feature = "-calt, -liga, -dlig";
 
@@ -21,11 +21,11 @@
       maximize = true;
       title = "ghostty";
 
-      custom-shader = "shaders/cursor_warp.glsl";
-      custom-shader-animation = "always";
+      # custom-shader = "shaders/cursor_warp.glsl";
+      # custom-shader-animation = "always";
 
     };
   };
 
-  xdg.configFile."ghostty/shaders/cursor_warp.glsl".source = ./sources/ghostty/cursor_warp.glsl;
+  # xdg.configFile."ghostty/shaders/cursor_warp.glsl".source = ./sources/ghostty/cursor_warp.glsl;
 }

@@ -106,7 +106,13 @@
     programs.zsh.enable = true;
 
     # Allow unfree packages
-    nixpkgs.config.allowUnfree = true;
+    nixpkgs.config = {
+        allowUnfree = true;
+        permittedInsecurePackages = [
+            # "firefox-esr-140-bin-unwrapped-140.17.0esr" # needed by zotero
+        ];
+    };
+
 
     # enable xdg
     xdg = {
@@ -153,7 +159,7 @@
         pkgs-unstable.pcloud
         pkgs.pdfarranger
         pkgs.phinger-cursors
-        pkgs.pokemmo-installer
+        # pkgs.pokemmo
         pkgs.qbittorrent
         pkgs.qucs-s
         pkgs.rlwrap
@@ -165,7 +171,7 @@
         pkgs.xremap
         pkgs.zip
         pkgs.zoom-us
-        pkgs.zotero
+        # pkgs.zotero
     ];
 
     # Enable man-pages
@@ -213,7 +219,7 @@
 
     services.mullvad-vpn = {
         enable = true;
-        package = pkgs.mullvad-vpn;
+        gui.enable = true;
     };
 
     nix.settings.use-xdg-base-directories = true;
