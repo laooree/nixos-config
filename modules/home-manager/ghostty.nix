@@ -9,7 +9,7 @@
   programs.ghostty = {
     enable = true;
     settings = {
-      font-size = 15;
+      font-size = 16;
       font-family = "AdwaitaMono Nerd Font";
       font-feature = "-calt, -liga, -dlig";
 
