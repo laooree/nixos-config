@@ -10,6 +10,7 @@
         brightnessctl # brightness control
         swaybg # background utility
         i3blocks # status utility
+        bluetui
     ];
 
     # Enable the gnome-keyring secrets vault.

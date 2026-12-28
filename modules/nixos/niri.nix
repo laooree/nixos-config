@@ -2,22 +2,27 @@
 
 {
 
-    programs.niri = {
-        enable = true;
-        package = pkgs.niri;
-    };
+    # services.desktopManager.gnome.enable = false;
+    # services.displayManager.gdm.enable = false;
 
-    security = {
-        polkit.enable = true;
-        pam.services.swaylock = {};
-    };
+    programs.niri.enable = true;
 
-    services.gnome.gnome-keyring.enable = true;
+    security.pam.services.greetd.enableGnomeKeyring = true;
+    # services.displayManager.ly = {
+    #     enable = true;
+    #     x11Support = false;
+    # };
 
-    environment.systemPackages = [
-        pkgs-unstable.noctalia-shell
-        pkgs.xwayland-satellite
-        pkgs.nautilus
+    networking.networkmanager.enable = true;
+    hardware.bluetooth.enable = true;
+    services.power-profiles-daemon.enable = true;
+    services.upower.enable = true;
+    services.udisks2.enable = true;
+    services.gvfs.enable = true;
+
+    environment.systemPackages = with pkgs; [
+        noctalia xwayland-satellite nautilus
+        phinger-cursors
     ];
 
 }

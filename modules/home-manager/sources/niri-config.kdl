@@ -227,7 +227,7 @@ layout {
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
-spawn-at-startup "noctalia-shell"
+spawn-at-startup "noctalia"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
@@ -307,6 +307,11 @@ window-rule {
 
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
+
+    Mod+D { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Super+Alt+L { spawn "noctalia" "msg" "session" "lock"; }
+    Mod+S { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
+    Mod+Shift+S { spawn "noctalia" "msg" "settings-toggle"; }
 
     Mod+T hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }

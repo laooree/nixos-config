@@ -83,13 +83,14 @@ in
             # Terminal
             "~(.*)" = " <span foreground='#8c6247'>󰄛 </span>   Kitty ";
             "/(.*)" = " <span foreground='#8c6247'>󰄛 </span>   Kitty ";
+            "ghostty" = " <span foreground='#ffffff'>󰊠 </span>   Ghostty ";
+
 
             # Browser
             "(.*)Mozilla Firefox" = " <span foreground='#ff721f'>󰈹 </span>  Firefox ";
             "(.*)Mozilla Firefox Private Browsing" = " <span foreground='#ff721f'>󰈹 </span>  Firefox (Incognito) ";
             "(.*)Vivaldi" = " <span foreground='#ef3939'>󰖟 </span>  Vivaldi ";
-            "(.*)Librewolf" = " <span foreground='#00acff'>󰖟 </span>  Librewolf ";
-            "(.*)Librewolf Private Browsing" = " <span foreground='#00acff'>󰖟 </span>  Librewolf (Incognito) ";
+            "(.*)Chromium" = " <span foreground='#8db6f8'> </span>  Chromium ";
 
             # Emacs
             "Gnu Emacs" = " <span foreground='#837bc3'> </span>  Emacs ";
@@ -131,7 +132,7 @@ in
           format-ethernet = " 󰈁 ";
           format-wifi = "     {signalStrength}% ";
           format-disconnected = "󰲛 ";
-          on-click = "kitty --title '  Network Manager TUI' bash -c nmtui";
+          on-click = "ghostty --title='  Network Manager TUI' -e nmtui";
         };
 
         "disk" = {
@@ -158,7 +159,7 @@ in
           format-connected = " 󰂱 ";
           format-off       = " 󰂲 ";
           format-disabled  = " 󰂲 ";
-          on-click = "kitty --title '󰂯 Bluetooth TUI' bash -c bluetui";
+          on-click = "ghostty --title='󰂯 Bluetooth TUI' -e bluetui";
         };
 
         "clock" = {
@@ -177,7 +178,7 @@ in
 		      format = "   ";
 		      tooltip = true;
           tooltip-format = "NixOS Unstable";
-          on-click = "kitty --title 'System Specs' bash -c 'fastfetch; exec bash'";
+          on-click = "ghostty --title='System Specs' -e zsh -c 'fastfetch; exec zsh'";
 	      };
 
         "custom/powermenu" = {
@@ -272,7 +273,7 @@ in
 
 
 
-    style = ''
+style = ''
 
       * {
         border: none;
@@ -281,8 +282,8 @@ in
       }
 
       window#waybar {
-        background: ${config.stylix.base16Scheme.base01};
-        color: ${config.stylix.base16Scheme.base05};
+        background: #1e1e1e;
+        color: #ffffff;
       }
 
       #network,
@@ -290,55 +291,55 @@ in
       #battery,
       #backlight,
       #disk {
-        color: ${config.stylix.base16Scheme.base05};
-        background: ${config.stylix.base16Scheme.base02};
+        color: #ffffff;
+        background: #303030;
         font-size: ${toString font-size}px;
       }
 
       #window {
-        color: ${config.stylix.base16Scheme.base05};
-        background: ${config.stylix.base16Scheme.base02};
+        color: #ffffff;
+        background: #303030;
         font-size: ${toString font-size}px;
       }
 
       #tray {
-        background: ${config.stylix.base16Scheme.base02};
+        background: #303030;
       }
 
       #bluetooth {
-        color: ${config.stylix.base16Scheme.base05};
-        background: ${config.stylix.base16Scheme.base15};
+        color: #ffffff;
+        background: #535353;
         font-size: ${toString font-size}px;
       }
 
       #clock {
-        color: ${config.stylix.base16Scheme.base01};
-        background: ${config.stylix.base16Scheme.base07};
+        color: #1e1e1e;
+        background: #00d3d0;
         font-size: ${toString font-size}px;
       }
 
       #privacy {
-        color: ${config.stylix.base16Scheme.base01};
-        background: ${config.stylix.base16Scheme.base0A};
+        color: #1e1e1e;
+        background: #d0bc00;
         font-size: ${toString font-size}px;
       }
 
       #custom-separator {
         font-size: ${toString bar-height}px;
-        color: ${config.stylix.base16Scheme.base01};
-        background: ${config.stylix.base16Scheme.base01};
+        color: #1e1e1e;
+        background: #1e1e1e;
       }
 
       #custom-nixos-logo {
-        color: ${config.stylix.base16Scheme.base01};
-        background: ${config.stylix.base16Scheme.base07};
+        color: #1e1e1e;
+        background: #00d3d0;
         font-size: ${toString bar-height}px;
       }
 
       #workspaces button {
         padding: 0 0px;
-        color: ${config.stylix.base16Scheme.base05};
-        background: ${config.stylix.base16Scheme.base14};
+        color: #ffffff;
+        background: #303030;
         border-radius: 0px;
         font-size: ${toString font-size}px;
         font-weight: 700;
@@ -346,32 +347,32 @@ in
 
       #workspaces button.focused {
         padding: 0 0px;
-        color: ${config.stylix.base16Scheme.base0A};
-        background: ${config.stylix.base16Scheme.base14};
+        color: #d0bc00;
+        background: #303030;
         border-radius: 0px;
         font-size: ${toString (font-size+4)}px;
       }
 
       #custom-powermenu {
-        color: ${config.stylix.base16Scheme.base01};
-        background: ${config.stylix.base16Scheme.base08};
+        color: #1e1e1e;
+        background: #ff5f59;
         font-size: ${toString font-size}px;
       }
 
       #taskbar {
-        color: ${config.stylix.base16Scheme.base05};
-        background: ${config.stylix.base16Scheme.base01};
+        color: #ffffff;
+        background: #1e1e1e;
         font-size: ${toString font-size}px;
         padding: 0 10px;
       }
 
       #taskbar button {
-        color: ${config.stylix.base16Scheme.base05};
+        color: #ffffff;
         padding: 0 10px;
       }
 
       #taskbar button.active {
-        color: ${config.stylix.base16Scheme.base0A};
+        color: #d0bc00;
         padding: 0 10px;
         font-weight: 700;
       }
@@ -380,41 +381,40 @@ in
       #custom-sep-bg-2,
       #custom-sep-bg-3,
       #custom-sep-bg-4 {
-        color: ${config.stylix.base16Scheme.base02};
-        background: ${config.stylix.base16Scheme.base01};
+        color: #303030;
+        background: #1e1e1e;
         font-size: ${toString bar-height}px;
       }
 
       #custom-sep-hl-1,
       #custom-sep-hl-3,
       #custom-sep-hl-4 {
-        background: ${config.stylix.base16Scheme.base01};
-        color: ${config.stylix.base16Scheme.base07};
+        background: #1e1e1e;
+        color: #00d3d0;
         font-size: ${toString bar-height}px;
       }
 
       #custom-sep-ws-2,
       #custom-sep-ws-4 {
-        background: ${config.stylix.base16Scheme.base01};
-        color: ${config.stylix.base16Scheme.base14};
+        background: #1e1e1e;
+        color: #303030;
         font-size: ${toString bar-height}px;
       }
 
       #custom-sep-pwb-3 {
-        background: ${config.stylix.base16Scheme.base01};
-        color: ${config.stylix.base16Scheme.base08};
+        background: #1e1e1e;
+        color: #ff5f59;
         font-size: ${toString bar-height}px;
       }
 
       #custom-sep-bt-1,
       #custom-sep-bt-3 {
-        background: ${config.stylix.base16Scheme.base01};
-        color: ${config.stylix.base16Scheme.base15};
+        background: #1e1e1e;
+        color: #535353;
         font-size: ${toString bar-height}px;
       }
 
     '';
-
   };
 
   home.file = {

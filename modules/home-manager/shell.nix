@@ -37,11 +37,10 @@
     initContent = ''
       # Custom prompt if zsh called from nix-shell
       if [ -n "$IN_NIX_SHELL" ]; then
-        PROMPT="%F{#2fafff} nix-shell%f in %F{#feacd0}%1~%f%k  "
+        PROMPT="%F{blue} nix-shell%f in %F{magenta}%1~%f  "
       else
-        PROMPT="%F{#00d3d0}%n%f in %F{#feacd0}%1~%f%k  "
+        PROMPT="%F{cyan}%n%f in %F{magenta}%1~%f  "
       fi
-
       zstyle ':completion:*' menu select # tab opens cmp menu
       # zstyle ':completion:*' special-dirs true # force . and .. to show in cmp menu
       zstyle ':completion:*' squeeze-slashes false # explicit disable to allow /*/

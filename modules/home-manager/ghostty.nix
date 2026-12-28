@@ -18,11 +18,13 @@
       shell-integration-features = "no-cursor";
       cursor-style = "block";
 
-      maximize = true;
       title = "ghostty";
+
+      background-opacity = 0.8;
 
       # custom-shader = "shaders/cursor_warp.glsl";
       # custom-shader-animation = "always";
+
 
     };
   };

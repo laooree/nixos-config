@@ -14,11 +14,11 @@
     config = {
 
       colors.focused = {
-        background =  "${config.stylix.base16Scheme.base00}";
-        border =      "${config.stylix.base16Scheme.base07}";
-        childBorder = "${config.stylix.base16Scheme.base07}";
-        indicator =   "${config.stylix.base16Scheme.base0A}";
-        text =        "${config.stylix.base16Scheme.base05}";
+        background =  "#000000";
+        border =      "#00d3d0";
+        childBorder = "#00d3d0";
+        indicator =   "#d0bc00";
+        text =        "#ffffff";
       };
       input = {
         "type:keyboard" = {
@@ -33,7 +33,7 @@
       };
 
       menu = "rofi -show drun -config ~/.config/rofi/themes/launcher.rasi";
-      terminal = "kitty";
+      terminal = "ghostty";
       gaps = {
         inner = 20;
         outer = 5;
@@ -43,12 +43,12 @@
       output = {
         "HDMI-A-1" = {
           # mode = "2560x1600@59.951Hz";
-          bg = "~/Pictures/wallpapers/wallpaper.png fill";
+          bg = "~/Pictures/wallpapers/wallpaper.jpg fill";
         };
         "eDP-1" = {
           # scale = "1.2";
           mode = "2560x1600@60Hz";
-          bg = "~/Pictures/wallpapers/wallpaper.png fill";
+          bg = "~/Pictures/wallpapers/wallpaper.jpg fill";
         };
       };
 
@@ -144,9 +144,9 @@
       border-size = 3;
       max-icon-size = 75;
 
-      background-color = "${config.stylix.base16Scheme.base00}ff";
-      border-color =     "${config.stylix.base16Scheme.base07}";
-      text-color =       "${config.stylix.base16Scheme.base05}";
+      background-color = "#000000ff";
+      border-color =     "#00d3d0";
+      text-color =       "#ffffff";
     };
   };
 

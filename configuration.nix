@@ -20,10 +20,10 @@
         ./modules/nixos/gaming.nix
         ./modules/nixos/gnome.nix
         ./modules/nixos/my-packages.nix
-        # ./modules/nixos/niri.nix
+        ./modules/nixos/sway.nix
+        ./modules/nixos/niri.nix
         ./modules/nixos/programming-languages.nix
         ./modules/nixos/syncthing.nix
-        # ./modules/nixos/xremap.nix
     ];
 
     # Bootloader.
@@ -172,6 +172,7 @@
         pkgs.zip
         pkgs.zoom-us
         # pkgs.zotero
+        pkgs.shotcut
     ];
 
     # Enable man-pages
