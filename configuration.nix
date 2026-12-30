@@ -195,8 +195,10 @@
     # services.openssh.enable = true;
 
     # Open ports in the firewall.
-    # networking.firewall.allowedTCPPorts = [ ... ];
-    # networking.firewall.allowedUDPPorts = [ ... ];
+    networking.firewall = {
+        allowedTCPPorts = [ 9090 ];
+        allowedUDPPorts = [ 54982 48123 39001 44044 59678 ];
+    };
     # Or disable the firewall altogether.
     # networking.firewall.enable = false;
 
