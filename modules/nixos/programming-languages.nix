@@ -11,8 +11,8 @@
         pyright
 
         # haskell
-        haskell.packages.ghc967.ghc
-        haskell.packages.ghc967.haskell-language-server
+        haskellPackages.ghc
+        haskellPackages.haskell-language-server
 
         # c
         gcc

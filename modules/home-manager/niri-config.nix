@@ -181,18 +181,18 @@
 
                 # Applications
                 "Mod+Return" = {
-                    _props.hotkey-overlay-title = "Open a Terminal: kitty";
-                    spawn = "kitty";
+                    _props.hotkey-overlay-title = "Open a Terminal: ghostty";
+                    spawn = "ghostty";
                 };
 
                 # Volume
                 "XF86AudioRaiseVolume" = {
                     _props.allow-when-locked = true;
-                    spawn-sh = "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0";
+                    spawn-sh = "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.02+ -l 1.0";
                 };
                 "XF86AudioLowerVolume" = {
                     _props.allow-when-locked = true;
-                    spawn-sh = "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-";
+                    spawn-sh = "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.02-";
                 };
                 "XF86AudioMute" = {
                     _props.allow-when-locked = true;
@@ -228,11 +228,11 @@
                 # Brightness
                 "XF86MonBrightnessUp" = {
                     _props.allow-when-locked = true;
-                    spawn = [ "brightnessctl" "--class=backlight" "set" "+10%" ];
+                    spawn = [ "brightnessctl" "--class=backlight" "set" "+5%" ];
                 };
                 "XF86MonBrightnessDown" = {
                     _props.allow-when-locked = true;
-                    spawn = [ "brightnessctl" "--class=backlight" "set" "10%-" ];
+                    spawn = [ "brightnessctl" "--class=backlight" "set" "5%-" ];
                 };
 
                 "Mod+O" = {

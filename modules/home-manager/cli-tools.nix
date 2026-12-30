@@ -11,16 +11,16 @@
     enable = true;
     package = pkgs.fastfetch;
     settings = {
-      logo = {
-        type = "kitty";
-        source = ../../images/logos/nixos-uwu.png;
-        height = 20;
-        width = 45;
-        padding = {
-          top = 6;
-          left = 3;
-        };
-      };
+      # logo = {
+      #   type = "kitty";
+      #   source = ../../images/logos/nixos-uwu.png;
+      #   height = 20;
+      #   width = 45;
+      #   padding = {
+      #     top = 6;
+      #     left = 3;
+      #   };
+      # };
       modules = [
         "break"
         {
