@@ -376,4 +376,13 @@
             };
         };
     };
+
+    # dconf.settings."org/gnome/desktop/interface" = {
+    #     color-scheme = "prefer-dark";
+    #     cursor-theme = "phinger-cursors-light";
+    #     cursor-size = 24;
+    #     font-name = "Arimo Nerd Font 11";
+    #     document-font-name = "Arimo Nerd Font 11";
+    #     monospace-font-name = "Iosevka Nerd Font 11";
+    # };
 }
