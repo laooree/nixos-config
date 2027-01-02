@@ -2,7 +2,7 @@
 
 {
     environment.systemPackages = [
-        pkgs-unstable.emacs-pgtk
+        pkgs-unstable.emacs
 
         pkgs.git
         pkgs.ispell
